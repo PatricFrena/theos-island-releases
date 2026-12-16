@@ -1,5 +1,13 @@
 # Novidades do Theo's Island
 
+## 0.12.2 (16/12/2026)
+
+- Novo em Configurações → Aparência: "Tamanho da ilha aberta", de 80% a 140%, separado do tamanho da ilha fechada. Tudo dentro dela cresce ou encolhe junto.
+- A letra na ilha fechada ficou mais legível: a ilha cresce quando a frase não cabe, o relógio sai da frente só quando ainda assim falta espaço, e a frase começa a rolar mais cedo, com tempo de ler o final.
+- Letras que não apareciam em alguns PCs foram corrigidas. Com a transição gradual do Spotify ligada, o app buscava a letra com a duração da música anterior; agora ele busca de novo quando a duração certa chega.
+- O Theo piscava errado: os olhos saíam do lugar na hora de fechar. Corrigido.
+- Nas Configurações, quando as abas não cabem na janela, aparecem setas para rolar e a aba escolhida sempre fica visível. O botão de voltar agora é uma casinha.
+
 ## 0.12.1 (16/12/2026)
 
 - O ícone do app agora é só o rostinho do Theo, sem o quadrado turquesa: no atalho, na barra de tarefas, na bandeja e no instalador.
