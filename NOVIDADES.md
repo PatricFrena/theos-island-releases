@@ -1,5 +1,10 @@
 # Novidades do Theo's Island
 
+## 0.12.1 (16/12/2026)
+
+- O ícone do app agora é só o rostinho do Theo, sem o quadrado turquesa: no atalho, na barra de tarefas, na bandeja e no instalador.
+- O rabo do Theo agora fica deitado no chão, ao lado da patinha, e abana levantando a pontinha.
+
 ## 0.12.0 (16/12/2026)
 
 - O Theo chegou: o mascote da ilha agora é o cachorrinho que dá nome ao app, no rosto da ilha fechada, de corpo inteiro na ilha aberta e nas configurações, e também no ícone.
