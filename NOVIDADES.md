@@ -1,5 +1,12 @@
 # Novidades do Theo's Island
 
+## 0.12.3 (16/12/2026)
+
+- Novo: cronômetro e temporizador. A aba nova da ilha cronometra de um horário a outro e guarda tudo num histórico, com título (antes ou depois de salvar) e o total do dia. No temporizador, você marca os minutos e a ilha avisa quando zerar, com o título e um som. Enquanto roda, o tempo aparece na ilha fechada no lugar do relógio, e continua certo mesmo se o app for fechado.
+- Novo em Configurações → Geral → Celular: as notificações do celular aparecem na ilha (WhatsApp, por exemplo), pelo Vincular ao Celular do Windows. Vem desligado, e dá para ocultar o conteúdo e escolher se aparecem só as do celular.
+- A letra na ilha fechada voltou a ter largura fixa, sem a ilha mudar de tamanho a cada frase. Frases longas continuam rolando, agora começando mais cedo.
+- O título da música e a saudação na ilha fechada rolam mais devagar, voltam rolando em vez de pular para o começo e esmaecem nas pontas em vez de serem cortados. O relógio com segundos também não faz mais o título recomeçar do zero.
+
 ## 0.12.2 (16/12/2026)
 
 - Novo em Configurações → Aparência: "Tamanho da ilha aberta", de 80% a 140%, separado do tamanho da ilha fechada. Tudo dentro dela cresce ou encolhe junto.
