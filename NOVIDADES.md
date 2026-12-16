@@ -1,5 +1,14 @@
 # Novidades do Theo's Island
 
+## 0.12.0 (16/12/2026)
+
+- O Theo chegou: o mascote da ilha agora é o cachorrinho que dá nome ao app, no rosto da ilha fechada, de corpo inteiro na ilha aberta e nas configurações, e também no ícone.
+- Configurações com cara nova: um painel de cartões com o resumo de cada seção, abas em pílula e o Theo comentando cada uma.
+- Novo alfinete na ilha aberta: marcado, ela fica aberta até você fechar de propósito. Também sobrevive ao print de tela.
+- A ilha agora mostra o que está tocando, não o player que você clicou por último. Se você ouve YouTube e foca o Spotify pausado, ela continua no YouTube.
+- Letras: a ilha confere duas vezes antes de dizer que não achou, e uma falha rápida do site não deixa a música sem letra por dias. A tela "Letra não encontrada" explica e leva ao lrclib.net para quem quiser ajudar a completar o acervo.
+- Lembrete de água com som, que você liga e desliga em Configurações, na aba Água.
+
 ## 0.11.0 (16/12/2026)
 
 - O relógio da ilha agora pode mostrar os segundos e usar o formato de 12 horas com AM/PM. É só ligar em Configurações, na aba Geral.
