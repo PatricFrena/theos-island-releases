@@ -1,5 +1,11 @@
 # Novidades do Theo's Island
 
+## 0.12.5 (17/12/2026)
+
+- Lembrete de água: o brilho azul agora fica passando pela borda da ilha até o aviso sumir, em vez de parar sozinho depois de três segundos.
+- O sininho do lembrete de água toca de novo a cada 3 segundos, até cinco vezes, enquanto o aviso estiver na tela, e para assim que você clica em Bebi ou Depois.
+- Corrigido: em alguns computadores o começo do som dos avisos saía cortado. Agora há um instante de silêncio antes do sino, para a placa de áudio acordar a tempo.
+
 ## 0.12.4 (17/12/2026)
 
 - Novo: o som dos avisos agora é do próprio app, com volume. Em Configurações → Geral → Sons dos avisos você ajusta o volume (de 0 a 100%) e testa. Ele toca mesmo se o esquema de sons do Windows estiver em "Sem sons", e vale para o lembrete de água, o Pomodoro e o temporizador.
