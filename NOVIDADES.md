@@ -1,5 +1,9 @@
 # Novidades do Theo's Island
 
+## 0.12.6 (17/12/2026)
+
+- Novo: o Theo agora fica com a carinha de "esperando você" quando um agente de IA precisa de você: um pedido de permissão em aberto, uma pergunta do Claude Code ou um agente parado esperando resposta. Na ilha fechada ele inclina a cabeça com um "?", e o cartão dele na ilha aberta avisa. Ele volta ao normal quando você responde.
+
 ## 0.12.5 (17/12/2026)
 
 - Lembrete de água: o brilho azul agora fica passando pela borda da ilha até o aviso sumir, em vez de parar sozinho depois de três segundos.
