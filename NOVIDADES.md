@@ -1,5 +1,13 @@
 # Novidades do Theo's Island
 
+## 0.12.4 (17/12/2026)
+
+- Novo: o som dos avisos agora é do próprio app, com volume. Em Configurações → Geral → Sons dos avisos você ajusta o volume (de 0 a 100%) e testa. Ele toca mesmo se o esquema de sons do Windows estiver em "Sem sons", e vale para o lembrete de água, o Pomodoro e o temporizador.
+- Novo: no lembrete de água, uma luz azul passa pela borda da ilha para chamar a atenção. Dá para desligar em Configurações → Água → Brilho na borda da ilha.
+- A ilha fechada agora mostra a capa do álbum em miniatura, ao lado de uma onda de áudio fininha que mexe enquanto a música toca. As duas têm opção em Configurações → Música (a antiga "Barrinhas de equalizador" virou "Onda de áudio").
+- Os mascotes dos agentes de IA saíram da ilha fechada, que ficou com mais espaço para o título da música. Os avisos de tarefa pronta e de resposta pedida continuam aparecendo.
+- Corrigido: a capa do Spotify às vezes não aparecia numa música até trocar de faixa. Agora o app tenta de novo até a imagem chegar.
+
 ## 0.12.3 (16/12/2026)
 
 - Novo: cronômetro e temporizador. A aba nova da ilha cronometra de um horário a outro e guarda tudo num histórico, com título (antes ou depois de salvar) e o total do dia. No temporizador, você marca os minutos e a ilha avisa quando zerar, com o título e um som. Enquanto roda, o tempo aparece na ilha fechada no lugar do relógio, e continua certo mesmo se o app for fechado.
